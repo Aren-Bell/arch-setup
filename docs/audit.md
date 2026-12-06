@@ -2,7 +2,7 @@
 
 | Area | Temuan |
 | --- | --- |
-| OS dan akses | Arch Linux, akun pengguna anggota `wheel`. Akses baca di VM menunjukkan PID 1 systemd dan virtualisasi Oracle VirtualBox. Shell yang tersedia bagi Codex tetap memiliki `NoNewPrivs=1`, dan `sudo` menolak mengambil hak root. |
+| OS | Arch Linux di Oracle VirtualBox dengan systemd. Akun pengguna anggota `wheel`. |
 | Hardware | 2 vCPU, RAM 3,8 GiB, VMSVGA, Ethernet Intel 82540EM, audio AC’97. |
 | Disk | Disk virtual 60 GiB. `/dev/sda2` ext4 di `/`, sekitar 45 GiB kosong. `/dev/sda1` FAT32 di `/boot`, sekitar 976 MiB kosong. Swap zram 1,9 GiB aktif. |
 | Boot | UEFI x64, Secure Boot nonaktif, systemd-boot 262.2. Boot saat audit memakai `arch-linux.efi`. Kernel `7.3.6-arch1-2`. Preset mkinitcpio `linux` menghasilkan UKI `/boot/EFI/Linux/arch-linux.efi`. Direktori ESP tidak dapat dibaca penuh tanpa root. |

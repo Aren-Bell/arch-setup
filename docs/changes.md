@@ -1,6 +1,6 @@
 # Instalasi dan pemulihan
 
-Upgrade dan instalasi paket telah selesai dari terminal pengguna. PipeWire dan WirePlumber sudah dijalankan di sesi pengguna. Konfigurasi Xfce baru diterapkan untuk akun pengguna dan tersedia di `configs/xfce4/`. Konfigurasi lama untuk kanal tersebut belum ada sehingga tidak perlu dicadangkan. Preset Zen dari repo sudah dipasang dari terminal pengguna dan pembuatan UKI berhasil. Lokasi cadangan sistem awal dicetak di terminal pengguna saat dibuat dan belum dapat diverifikasi dari Codex.
+Upgrade dan instalasi paket telah selesai dari terminal pengguna. PipeWire dan WirePlumber sudah dijalankan di sesi pengguna. Konfigurasi Xfce baru diterapkan untuk akun pengguna dan tersedia di `configs/xfce4/`. Konfigurasi lama untuk kanal tersebut belum ada sehingga tidak perlu dicadangkan. Preset Zen dari repo sudah dipasang dari terminal pengguna dan pembuatan UKI berhasil.
 
 ## Persiapan dari terminal MATE
 

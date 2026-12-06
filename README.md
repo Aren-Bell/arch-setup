@@ -1,7 +1,5 @@
 # Setup Arch Linux di VirtualBox
 
-Audit dilakukan pada 6 Desember 2026 (WIB). Jalankan perubahan administratif dari terminal di desktop Arch. Shell Codex menerapkan `NoNewPrivs`, sehingga tidak bisa mengambil hak root lewat `sudo`.
-
 - [Audit VM](docs/audit.md)
 - [Cadangan, instalasi dan pemulihan](docs/changes.md)
 - [Hasil pemeriksaan dan uji lanjutan](docs/verification.md)
