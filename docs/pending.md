@@ -1,0 +1,10 @@
+# Pekerjaan tertunda
+
+- Zen sudah dijadikan default dari terminal pengguna setelah boot percobaan berhasil. Peralihan NetworkManager dan konfigurasi layanan saat boot sudah selesai. Jaringan tetap berfungsi setelah reboot berikutnya. Docker aktif. Bluetooth diaktifkan saat boot dan menunggu adaptor. Pengguna sudah login ke Xfce/X11. Pengaturan panel dan dock telah diverifikasi melalui Xfconf. Pengguna sudah mengonfirmasi keluaran audio dan input mikrofon.
+- Docker dan mise dipasang dari repo resmi. Codex yang sudah digunakan cukup sebagai AI harness. Pengguna belum mengizinkan penambahan ke grup Docker.
+- Clipboard Windows ke Arch sudah diuji oleh pengguna. Bluetooth masih membutuhkan adaptor USB yang diteruskan ke guest. Jika pengguna tidak memakai Bluetooth dari VM, bagian ini dapat dilewati.
+- Root masih ext4. Opsi migrasi paling mudah dipulihkan adalah menyiapkan Btrfs pada disk virtual baru, menyalin atau memulihkan data secara offline, menyesuaikan fstab dan UKI, serta menguji boot sebelum mengalihkan disk lama. Opsi konversi ext4 offline perlu evaluasi terpisah, backup teruji, dan persetujuan khusus. Setelah migrasi, audit subvolume root dan home sebelum menentukan cakupan snapshot dan retensi. ESP FAT32 `/boot` perlu mekanisme backup sendiri. Snapshot Btrfs melindungi subvolume terpilih, sedangkan snapshot VirtualBox mencatat keadaan VM melalui host. [Btrfs di ArchWiki](https://wiki.archlinux.org/title/Btrfs).
+
+## Berbagi VM sebagai OVA
+
+Siapkan salinan khusus distribusi, periksa lisensi paket dan aset, lalu keluarkan kredensial, sesi akun, profil browser, kunci, riwayat terminal, file pribadi, cadangan, dan koneksi jaringan privat dari salinan tersebut. Jalankan pembersihan dan shutdown manual pada salinan setelah pemeriksaan. Di VirtualBox Manager pada Windows, pilih **File → Export Appliance**, pilih salinan VM, dan simpan sebagai OVA. Import dengan **File → Import Appliance**. Periksa UEFI, pilihan jaringan, kebijakan alamat MAC, dan boot pada VM hasil import sebelum membagikan. Simpan OVA di luar repo. [Panduan ekspor Oracle VirtualBox](https://download.virtualbox.org/virtualbox/7.0.16/UserManual.pdf#page=47).
