@@ -16,6 +16,12 @@
 
 - Pengguna mengonfirmasi clipboard dari Windows ke guest dan keluaran suara berfungsi. PipeWire menyediakan input mikrofon virtual, dengan profil Analog Stereo Duplex dan mute nonaktif. Pengguna mengonfirmasi input mikrofon berfungsi melalui uji rekaman. Tidak ada adaptor Bluetooth yang terlihat di guest.
 
+## Btrfs dan snapshot
+
+- Boot ke `arch-linux-zen-btrfs.efi` berhasil dengan Linux Zen. Root terpasang dari `/dev/sda3[/@]` dengan tipe Btrfs, dan partisi ext4 lama masih ada di `/dev/sda2`.
+- `/.snapshots` terpasang dari subvolume `@snapshots`. Perintah `btrfs property get -t subvol /.snapshots/root-pertama ro` mengembalikan `ro=true`.
+- NetworkManager, Docker, dan VirtualBox Guest Additions aktif setelah boot Btrfs.
+
 ## Pemeriksaan setelah perubahan
 
 | Area | Pemeriksaan |

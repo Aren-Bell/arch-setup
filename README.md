@@ -1,9 +1,11 @@
 # Setup Arch Linux di VirtualBox
 
-- [Audit VM](docs/audit.md)
+- [Audit awal VM](docs/audit.md)
 - [Cadangan, instalasi dan pemulihan](docs/changes.md)
 - [Hasil pemeriksaan dan uji lanjutan](docs/verification.md)
-- [Pekerjaan tertunda, Btrfs dan distribusi OVA](docs/pending.md)
+- [Uji perangkat dan distribusi OVA](docs/pending.md)
+
+VM pengujian sudah boot dengan Linux Zen dari root Btrfs. [Hasil verifikasi boot dan snapshot](docs/verification.md#btrfs-dan-snapshot).
 
 ## Mulai untuk anggota kelompok
 

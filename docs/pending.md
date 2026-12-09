@@ -1,9 +1,7 @@
 # Pekerjaan tertunda
 
-- Zen sudah dijadikan default dari terminal pengguna setelah boot percobaan berhasil. Peralihan NetworkManager dan konfigurasi layanan saat boot sudah selesai. Jaringan tetap berfungsi setelah reboot berikutnya. Docker aktif. Bluetooth diaktifkan saat boot dan menunggu adaptor. Pengguna sudah login ke Xfce/X11. Pengaturan panel dan dock telah diverifikasi melalui Xfconf. Pengguna sudah mengonfirmasi keluaran audio dan input mikrofon.
-- Docker dan mise dipasang dari repo resmi. Codex yang sudah digunakan cukup sebagai AI harness. Pengguna belum mengizinkan penambahan ke grup Docker.
-- Clipboard Windows ke Arch sudah diuji oleh pengguna. Bluetooth masih membutuhkan adaptor USB yang diteruskan ke guest. Jika pengguna tidak memakai Bluetooth dari VM, bagian ini dapat dilewati.
-- Root masih ext4. Opsi migrasi paling mudah dipulihkan adalah menyiapkan Btrfs pada disk virtual baru, menyalin atau memulihkan data secara offline, menyesuaikan fstab dan UKI, serta menguji boot sebelum mengalihkan disk lama. Opsi konversi ext4 offline perlu evaluasi terpisah, backup teruji, dan persetujuan khusus. Setelah migrasi, audit subvolume root dan home sebelum menentukan cakupan snapshot dan retensi. ESP FAT32 `/boot` perlu mekanisme backup sendiri. Snapshot Btrfs melindungi subvolume terpilih, sedangkan snapshot VirtualBox mencatat keadaan VM melalui host. [Btrfs di ArchWiki](https://wiki.archlinux.org/title/Btrfs).
+- Tes Wi-Fi dengan iwd menunggu adaptor Wi-Fi yang terlihat di guest. Ethernet virtual sudah diuji.
+- Tes pairing Bluetooth dengan Blueman menunggu adaptor Bluetooth yang terlihat di guest.
 
 ## Berbagi VM sebagai OVA
 

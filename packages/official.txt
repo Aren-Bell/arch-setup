@@ -1,4 +1,5 @@
 extra/linux-zen
+core/btrfs-progs
 extra/virtualbox-guest-utils
 extra/xorg-server
 extra/xfce4-session

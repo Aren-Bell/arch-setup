@@ -102,6 +102,12 @@ sudo systemctl disable systemd-networkd.service &&
 
 Jika harus kembali setelah perubahan enablement, jalankan `sudo systemctl disable --now NetworkManager.service`, lalu `sudo systemctl enable --now systemd-networkd.service`. Unit paket menyertakan soketnya melalui pengaturan `Also=`. File `.network` dan symlink resolver lama tetap tersedia. [NetworkManager di ArchWiki](https://wiki.archlinux.org/title/NetworkManager).
 
+## Migrasi root ke Btrfs
+
+Pada VM pengujian, partisi ext4 lama diperkecil secara offline. Sistem dipindahkan ke subvolume `@` pada partisi Btrfs baru di disk yang sama. Partisi ext4 lama tetap tersedia. EFI di `/boot` dipakai bersama, dengan UKI terpisah untuk root Btrfs bernama `arch-linux-zen-btrfs.efi`.
+
+Snapshot pertama disimpan di `/.snapshots/root-pertama` dan bersifat read-only. Direktori `/home` berada di subvolume root. Partisi EFI di `/boot` berada di luar cakupan snapshot. Lihat [hasil verifikasi](verification.md#btrfs-dan-snapshot).
+
 ## Audio, Bluetooth dan Docker
 
 - Dari sesi pengguna, periksa unit PulseAudio dan PipeWire yang aktif. Setelah stack baru terpasang, jalankan `systemctl --user start pipewire.socket pipewire-pulse.socket wireplumber.service`, periksa `wpctl status`, lalu uji keluaran lewat Pavucontrol dan MPV. Pastikan satu server PulseAudio aktif sebelum mengubah pengaturan startup.
